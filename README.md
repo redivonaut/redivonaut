@@ -27,6 +27,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
-<div align="center">
+<p align="center">
   ![redivonaut's GitHub stats](https://github-readme-stats.vercel.app/api?username=redivonaut&show_icons=true&theme=dark&hide=prs)
-</div>
+</p>
