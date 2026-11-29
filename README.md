@@ -27,8 +27,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
-## GitHub Stats
-
-![redivonaut's GitHub stats](https://github-readme-stats.vercel.app/api?username=redivonaut&show_icons=true&theme=default&hide=prs)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=redivonaut&layout=compact&theme=default)
+<div align="center">
+  ![redivonaut's GitHub stats](https://github-readme-stats.vercel.app/api?username=redivonaut&show_icons=true&theme=dark&hide=prs)
+</div>
