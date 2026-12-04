@@ -13,16 +13,17 @@ Junior developer building FFXIV Dalamud plugins and web tools with C# and TypeSc
 
 ## Stack
 
-**Languages:** `C#` `TypeScript` `JavaScript` `HTML` `CSS`  
+**Languages:** `C#` `TypeScript` `JavaScript` `HTML` `CSS` `PowerShell`  
 **Frameworks & Runtime:** `.NET 10` `Dalamud` `Astro` `Node.js` `Vitest` `xUnit`  
 **Data & Infra:** `SQLite (WAL)` `Git` `GitHub Actions`  
 **Tools:** `VS Code` `Rider/IntelliJ` `XIVLauncher` `Dalamud`
 
 ## Currently
 
-- Deepening C#/.NET through Dalamud plugin development (FFXIV ecosystem)
-- Exploring Rust for systems tooling
-- Building out a local-first desktop utility suite
+- Shipping Dispatch: CWLS injection validated, dashboard polish and in-game testing
+- CWLSTracker v1.4: roster diagnostics, shell renames, departed members, web view export
+- na-huntings: real-time hunt data pipeline and Astro migration
+- Exploring Rust for local-first CLI tooling
 
 ## Connect
 
