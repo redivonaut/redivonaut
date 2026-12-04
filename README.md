@@ -28,5 +28,5 @@
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white)
 
 
-![redivonaut's GitHub stats](https://github-readme-stats.vercel.app/api?username=redivonaut&show_icons=true&theme=dark&hide=prs)
+![GitHub Stats Card](https://ghstats.dev/api/card?username=redivonaut)
 
