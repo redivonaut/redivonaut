@@ -1,9 +1,9 @@
 # redivonaut
-Junior developer building FFXIV Dalamud plugins and web tools with C# and TypeScript.
+Junior developer building game mods and web tools with C# and TypeScript.
 
 ## Featured Projects
 
-- **[FFXIV.CwlsRelay (Dispatch)](https://github.com/redivonaut/dispatch)** — Dalamud plugin that posts hunt-train and S-rank relay messages to cross-world/local linkshells and chat channels with one click. Manual trigger, per-button presets, game-native `<flag>` expansion. `C#` `.NET 10` `Dalamud API 15` *(private repo)*
+- **[Dispatch](https://github.com/redivonaut/dispatch)** — Plugin for an MMO that posts hunt-train and S-rank relay messages to cross-world/local linkshells and chat channels with one click. Manual trigger, per-button presets, game-native placeholder expansion. `C#` `.NET 10` `Dalamud API 15` *(private repo)*
 
 - **[CWLSTracker](https://github.com/redivonaut/cwls-tracker)** — Cross-world linkshell roster tracker with SQLite WAL caching, online/last-online state, per-shell storage, virtualized UI, and diagnostics. Verified on live client (API 15.0.4.1). `C#` `.NET 10` `SQLite` `Dalamud` *(private repo)*
 
@@ -16,7 +16,7 @@ Junior developer building FFXIV Dalamud plugins and web tools with C# and TypeSc
 **Languages:** `C#` `TypeScript` `JavaScript` `HTML` `CSS` `PowerShell`  
 **Frameworks & Runtime:** `.NET 10` `Dalamud` `Astro` `Node.js` `Vitest` `xUnit`  
 **Data & Infra:** `SQLite (WAL)` `Git` `GitHub Actions`  
-**Tools:** `VS Code` `Rider/IntelliJ` `XIVLauncher` `Dalamud`
+**Tools:** `VS Code` `Rider/IntelliJ` `Dalamud`
 
 ## Currently
 
