@@ -1,8 +1,6 @@
 # redivonaut
 Junior developer building game mods and web tools with C# and TypeScript.
 
-## Stack
-
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=cs,cloudflare,css,git,html,java,latex,npm,ps,py" />
