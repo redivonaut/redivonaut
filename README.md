@@ -1,5 +1,4 @@
 # redivonaut
-Junior developer building game mods and web tools with C# and TypeScript.
 
 <p align="center">
   <a href="https://skillicons.dev">
