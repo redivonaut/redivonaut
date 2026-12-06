@@ -3,10 +3,11 @@ Junior developer building game mods and web tools with C# and TypeScript.
 
 ## Stack
 
-**Languages:** `C#` `TypeScript` `JavaScript` `HTML` `CSS` `PowerShell`  
-**Frameworks & Runtime:** `.NET 10` `Astro` `Node.js` `Vitest` `xUnit`  
-**Data & Infra:** `SQLite (WAL)` `Git` `GitHub Actions` `Cloudflare Pages`  
-**Tools:** `VS Code` `Rider/IntelliJ`
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,cloudflare,css,git,html,java,latex,npm,ps,py" />
+  </a>
+</p>
 
 ## Connect
 
