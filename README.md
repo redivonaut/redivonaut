@@ -4,6 +4,6 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,cloudflare,css,git,html,java,latex,npm,ps,py" />
+    <img src="https://skillicons.dev/icons?i=cs,java,latex,py" />
   </a>
 </p>
