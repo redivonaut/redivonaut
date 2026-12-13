@@ -1,11 +1,2 @@
-<div align="center">
-<pre>
-                     888 d8b                                              888    
-                     888 Y8P                                              888    
-                     888                                                  888    
-888d888 .d88b.   .d88888 888 888  888  .d88b.  88888b.   8888b.  888  888 888888 
-888P"  d8P  Y8b d88" 888 888 888  888 d88""88b 888 "88b     "88b 888  888 888    
-888    88888888 888  888 888 Y88  88P 888  888 888  888 .d888888 888  888 888    
-888    Y8b.     Y88b 888 888  Y8bd8P  Y88..88P 888  888 888  888 Y88b 888 Y88b.  
-888     "Y8888   "Y88888 888   Y88P    "Y88P"  888  888 "Y888888  "Y88888  "Y888 
-</pre>
+> *"We are attempting to survive our time so we may live into yours."*
+> — Jimmy Carter, *Voyager Golden Record* (1977)
