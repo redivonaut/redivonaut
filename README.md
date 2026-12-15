@@ -1,2 +1,1 @@
-> *"We are attempting to survive our time so we may live into yours."*
-> — Jimmy Carter, *Voyager Golden Record* (1977)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=2000&color=F7CA22&center=true&multiline=true&repeat=false&width=435&height=100&lines=%22We+are+attempting+to+survive+our;+time+so+we+may+live+into+yours.%22;%E2%80%94+Jimmy+Carter+%281977%29)](https://git.io/typing-svg)
